@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Refresh contribution charts
 
 on:
   schedule:
@@ -12,6 +12,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: Platane/snk@v3
         with:
           github_user_name: shreyam1008
@@ -20,6 +23,24 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Render the 3D calendar from GitHub's daily counts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api graphql -F login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar' |
+            node scripts/contributions.mjs > dist/contributions.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
