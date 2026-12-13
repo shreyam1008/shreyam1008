@@ -38,7 +38,7 @@ I joined GitHub in January 2016. One of my early commits was a [Python price tra
 > **Frontend** — The user should feel *happy*. I obsess over 2px alignment shifts, 60fps scroll, and hover states nobody consciously notices but everyone unconsciously feels. The best UI is the one where nothing feels wrong and you can't explain why.
 
 > [!TIP]
-> **Backend** — Fast as physically possible. Go on all cores. I'd go Zig or Rust if I had the temperament, but Go ships today and ships clean.
+> **Backend** — Go is my first pick for a service. On the desktop, I used Rust to build [TailScout](https://github.com/shreyam1008/tailScout), a native Linux app for Tailscale.
 
 > [!WARNING]
 > **Database** — A necessary evil I've learned to respect. I don't love writing SQL at 2 AM, but the database is always right and I am usually wrong. We may never truly understand each other — best I can do is pick SQL over NoSQL. Don't expect anything else.
@@ -284,42 +284,65 @@ Institute of Engineering, Pulchowk Campus<br/>
 <div align="center">
 
 #### Languages I think in
+
+![Go](https://img.shields.io/badge/Go-00667D?style=for-the-badge&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-983D29?style=for-the-badge&logo=rust&logoColor=white)
 
-#### Frontend — where the pixels live
+#### Frontend
+
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+[![TanStack Query, Router and Start](https://img.shields.io/badge/TanStack-Query_%C2%B7_Router_%C2%B7_Start-28354A?style=for-the-badge&logo=tanstack&logoColor=white&labelColor=9E3544)](https://tanstack.com/)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F637B?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-4F50B5?style=for-the-badge&logo=vite&logoColor=white)
 
-#### Backend & Infra — where the magic happens
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+#### Data, analytics & identity
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-2A619D?style=for-the-badge&logo=metabase&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-203B46?style=for-the-badge&logo=keycloak&logoColor=83D3F8)
 
-#### The fast lane 🏎️
+#### Servers & deployment
+
+![Docker](https://img.shields.io/badge/Docker-165DAD?style=for-the-badge&logo=docker&logoColor=white)
+[![Arcane](https://img.shields.io/badge/Arcane-583388?style=for-the-badge)](https://getarcane.app/)
+![Caddy](https://img.shields.io/badge/Caddy-196C98?style=for-the-badge&logo=caddy&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-9C4213?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+#### Observability
+
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-404062?style=for-the-badge&logo=opentelemetry&logoColor=FFCC61)
+![Grafana](https://img.shields.io/badge/Grafana-20252E?style=for-the-badge&logo=grafana&logoColor=FF9B45)
+![Loki](https://img.shields.io/badge/Loki-34465B?style=for-the-badge&logo=grafana&logoColor=F8CF66)
+
+#### Everyday tools
+
 ![Bun](https://img.shields.io/badge/Bun-000?style=for-the-badge&logo=bun&logoColor=white)
-![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![uv](https://img.shields.io/badge/uv-8B3598?style=for-the-badge&logo=uv&logoColor=white)
+![Git](https://img.shields.io/badge/Git-B03520?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
 ---
 
-## 🔧 Open-Source Battle Scars & Homelab Life
+## 🔧 Inside my homelab
 
 > [!TIP]
-> **The tools I've battled into submission** — Deployed, configured, debugged, cursed at, and eventually made work. I don't know why half of these take a PhD to set up, but they're the most respectful tools in the bunch — and I'd choose them over any proprietary alternative, every single time.<br/><br/>
-> ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white) ![Keycloak](https://img.shields.io/badge/Keycloak-000?style=for-the-badge&logo=keycloak&logoColor=white) ![Element](https://img.shields.io/badge/Element-0DBD8B?style=for-the-badge&logo=element&logoColor=white) ![Zulip](https://img.shields.io/badge/Zulip-1E1C22?style=for-the-badge&logo=zulip&logoColor=white) ![Stremio](https://img.shields.io/badge/Stremio-9B59B6?style=for-the-badge&logo=stremio&logoColor=white)
+> **Where did those two seconds go?** I use [OpenTelemetry](https://opentelemetry.io/) to trace a slow request across services. Then I take the trace ID into Grafana and pull up the matching logs in [Loki](https://grafana.com/docs/loki/latest/). Was it one slow query or three quick failures with a long wait between retries?
 
 > [!NOTE]
-> **Homelab person** — I will absolutely spend 2× the time self-hosting a NAS than it would cost to just pay for a cloud storage subscription. Network-wide ad-free DNS routing through a Raspberry Pi under my desk? Yes please. It's not about the money anymore. It's about the principle. And the uptime dashboard. And the blinking LEDs.<br/><br/>
-> ![Raspberry_Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white) ![AdGuard_Home](https://img.shields.io/badge/AdGuard_Home-68B739?style=for-the-badge&logo=adguard&logoColor=white) ![TrueNAS](https://img.shields.io/badge/TrueNAS-10497B?style=for-the-badge&logo=truenas&logoColor=white)
+> **My homelab** — I use [Arcane](https://getarcane.app/) to manage Docker containers and Compose projects across my servers. A Raspberry Pi under my desk runs AdGuard Home for the whole network. TrueNAS handles storage. I could pay for cloud storage, but then whose blinking lights would I stare at?
+
+<div align="center">
+
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white) ![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-347446?style=for-the-badge&logo=adguard&logoColor=white) ![TrueNAS](https://img.shields.io/badge/TrueNAS-10497B?style=for-the-badge&logo=truenas&logoColor=white)
+<br/>
+![Element](https://img.shields.io/badge/Element-0A7254?style=for-the-badge&logo=element&logoColor=white)
+![Zulip](https://img.shields.io/badge/Zulip-1E1C22?style=for-the-badge&logo=zulip&logoColor=white)
+![Stremio](https://img.shields.io/badge/Stremio-804295?style=for-the-badge&logo=stremio&logoColor=white)
+
+</div>
 
 ---
 
