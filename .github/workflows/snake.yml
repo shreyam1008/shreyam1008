@@ -12,9 +12,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      # Create the directory as the runner before the snake container writes to it.
+      - run: mkdir -p dist
       - uses: Platane/snk@v3
         with:
           github_user_name: shreyam1008
@@ -42,7 +44,7 @@ jobs:
             }' --jq '.data.user.contributionsCollection.contributionCalendar' |
             node scripts/contributions.mjs > dist/contributions.svg
 
-      - uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: output
           build_dir: dist
