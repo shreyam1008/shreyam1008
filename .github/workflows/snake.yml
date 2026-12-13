@@ -36,12 +36,31 @@ jobs:
             query($login: String!) {
               user(login: $login) {
                 contributionsCollection {
-                  contributionCalendar {
-                    weeks { contributionDays { date contributionCount } }
+                  contributionCalendar { weeks { contributionDays { date contributionCount } } }
+                }
+                imported: contributionsCollection(from:"2026-06-24T00:00:00Z", to:"2026-12-09T23:59:59Z") {
+                  commitContributionsByRepository(maxRepositories:100) {
+                    repository { nameWithOwner }
+                    contributions(first:100) { nodes { occurredAt commitCount } }
                   }
                 }
               }
-            }' --jq '.data.user.contributionsCollection.contributionCalendar' |
+              repository(owner:$login, name:"markpad") {
+                defaultBranchRef { target {
+                  ... on Commit {
+                    summer: history(first:100, since:"2026-06-25T00:00:00Z", until:"2026-09-11T23:59:59Z") {
+                      nodes { authoredDate author { user { login } } }
+                    }
+                    fall: history(first:100, since:"2026-09-12T00:00:00Z", until:"2026-12-09T23:59:59Z") {
+                      nodes { authoredDate author { user { login } } }
+                    }
+                  }
+                } }
+              }
+            }' --jq '.data as $data | .data.user | .contributionsCollection.contributionCalendar + {
+              markpadDates: [($data.repository.defaultBranchRef.target.summer.nodes[], $data.repository.defaultBranchRef.target.fall.nodes[]) | select(.author.user.login=="shreyam1008") | .authoredDate[:10]],
+              markpad: [.imported.commitContributionsByRepository[] | select(.repository.nameWithOwner == "shreyam1008/markpad") | .contributions.nodes[]]
+            }' |
             node scripts/contributions.mjs > dist/contributions.svg
 
       - uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
