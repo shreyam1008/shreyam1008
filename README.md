@@ -365,7 +365,7 @@ Institute of Engineering, Pulchowk Campus<br/>
 
 <div align="center">
 
-<img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=shreyam1008&theme=dark&stats=true" alt="3D Isometric GitHub Contributions" width="100%" />
+<img src="https://raw.githubusercontent.com/shreyam1008/shreyam1008/output/contributions.svg" alt="A year of GitHub contributions by day. Bar heights use a logarithmic scale." width="100%" />
 
 </div>
 
