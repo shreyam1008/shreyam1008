@@ -232,12 +232,12 @@ Institute of Engineering, Pulchowk Campus<br/>
 <td width="50%" valign="top">
 
 ### 🗄️ [dbterm](https://dbterm.shreyam1008.com.np/)
-> **A keyboard-first database workbench that stays out of your way.**
-> <sub>v0.10.0 supports PostgreSQL, MySQL, SQLite, Turso & Cloudflare D1, with a complete in-app guide, backup workflows, generated Markdown docs, and agent-readable discovery surfaces.</sub><br/>
+> **A keyboard-first terminal database explorer and SQL client.**
+> <sub>Follow an order to its customer, compare rows before and after a deploy, and schedule backups with automatic checks.</sub><br/>
 
-`Go` `Terminal UI` `PostgreSQL` `MySQL` `SQLite` `Turso` `D1`
+`Go` `Terminal UI` `PostgreSQL` `MySQL/MariaDB` `SQLite` `Turso` `D1`
 <br/>
-[![dbterm](https://img.shields.io/badge/Download-dbterm-green?style=flat-square)](https://github.com/shreyam1008/dbterm/releases)
+[![Download dbterm](https://img.shields.io/badge/Download-dbterm-green?style=flat-square)](https://github.com/shreyam1008/dbterm/releases/latest) · [Feature tour](https://dbterm.shreyam1008.com.np/features/#quick-tour) · [Source](https://github.com/shreyam1008/dbterm)
 
 </td>
 <td width="50%" valign="top">
