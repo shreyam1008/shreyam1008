@@ -12,6 +12,32 @@ for (const [i, day] of days.entries()) {
   if (i) assert.equal(Date.parse(day.date) - Date.parse(days[i - 1].date), 86400000);
 }
 
+// GitHub may count both versions after a force push. On the affected dates
+// compare only Markpad's contribution subtotal with its actual author dates.
+// Never add contributions. Retire the correction once GitHub has recounted.
+const importVisible = days[0].date <= '2026-06-23';
+let duplicates = 0;
+// The import ended on June 23 by author date. All 126 later commits retained
+// their dates. Skip the correction if the historical window changes.
+if (calendar.markpadDates?.length === 126 && Array.isArray(calendar.markpad)) {
+  const actual = new Map([['2026-06-24', 0]]);
+  for (const date of calendar.markpadDates) actual.set(date, (actual.get(date) ?? 0) + 1);
+  const reported = new Map(
+    calendar.markpad.map(({ occurredAt, commitCount }) => [occurredAt.slice(0, 10), commitCount]),
+  );
+  for (const day of days) {
+    if (!actual.has(day.date)) continue;
+    const count = reported.get(day.date) ?? 0;
+    const excess = count - actual.get(day.date);
+    const limit = day.date === '2026-06-24' ? 642 : actual.get(day.date);
+    if (Number.isInteger(count) && excess > 0 && excess <= limit && count <= day.contributionCount) {
+      day.contributionCount -= excess;
+      duplicates += excess;
+    }
+  }
+}
+if (duplicates) console.error('Excluded ' + duplicates + ' stale Markpad revisions.');
+
 const number = (n) => n.toLocaleString('en-US');
 const format = new Intl.DateTimeFormat('en-US', {
   timeZone: 'UTC',
@@ -115,6 +141,8 @@ for (const [i, { date, contributionCount: n }] of days.entries()) {
     );
   }
 }
+if (importVisible) text(38, 399, 'Imported Markpad work uses estimated author dates.', 'month');
+if (duplicates) text(38, 421, 'Duplicate Markpad revisions excluded.', 'month');
 text(38, 470, range);
 text(1060, 470, 'Daily contributions · Log scale', '', 'end');
 // The legend uses fixed ranges. Colour keeps the same meaning all year.
