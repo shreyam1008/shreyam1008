@@ -331,9 +331,6 @@ Institute of Engineering, Pulchowk Campus<br/>
 
 ## 🔧 Inside my homelab
 
-> [!TIP]
-> **Where did those two seconds go?** I use [OpenTelemetry](https://opentelemetry.io/) to trace a slow request across services. Then I take the trace ID into Grafana and pull up the matching logs in [Loki](https://grafana.com/docs/loki/latest/). Was it one slow query or three quick failures with a long wait between retries?
-
 > [!NOTE]
 > **My homelab** — I use [Arcane](https://getarcane.app/) to manage Docker containers and Compose projects across my servers. A Raspberry Pi under my desk runs AdGuard Home for the whole network. TrueNAS handles storage. I could pay for cloud storage, but then whose blinking lights would I stare at?
 
