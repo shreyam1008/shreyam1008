@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- TYPING SVG HEADER -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=1000&height=120&lines=%F0%9F%9A%80+Full-Stack+Engineer+%7C+7%2B+Years;%F0%9F%8F%86+National+Award+Winner+%7C+Open-Source+Toolsmith;)](https://git.io/typing-svg)
+[![Shreyam Adhikari · Full-Stack Engineer · A Decade on GitHub](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=1000&height=120&lines=%F0%9F%9A%80+Full-Stack+Engineer+%7C+A+Decade+on+GitHub;%F0%9F%8F%86+National+Award+Winner+%7C+Open-Source+Toolsmith;)](https://shreyam1008.com.np/)
 
 <br/>
 
@@ -24,11 +24,11 @@
 
 <div align="center">
 
-**Senior Full-Stack Engineer · 7+ years · Open-source obsessive**
+**Senior Full-Stack Engineer · 7+ years of experience · A decade on GitHub**
 <br/>
 <sub>B.E. and M.Sc. in CS, but still Googling how to center a div</sub>
 
-*I ship frontend, backend, infra, and the strong opinions that holds them together.*
+I joined GitHub in January 2016. One of my early commits was a [Python price tracker](https://github.com/shreyam1008/price-tracker/commit/eb0aed8aa2d5fb51e449e37fd84282cf7e920fa9). These days, a bug in one of my apps sometimes leads to [a fix in someone else’s project](https://shreyam1008.com.np/projects/#open-source).
 
 </div>
 
