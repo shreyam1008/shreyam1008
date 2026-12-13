@@ -24,7 +24,7 @@
 
 <div align="center">
 
-**Senior Full-Stack Engineer · 7+ years of experience · A decade on GitHub**
+**Senior Full-Stack Engineer · 8+ years of experience · A decade on GitHub**
 <br/>
 <sub>B.E. and M.Sc. in CS, but still Googling how to center a div</sub>
 
@@ -38,13 +38,15 @@ I joined GitHub in January 2016. One of my early commits was a [Python price tra
 > **Frontend** — The user should feel *happy*. I obsess over 2px alignment shifts, 60fps scroll, and hover states nobody consciously notices but everyone unconsciously feels. The best UI is the one where nothing feels wrong and you can't explain why.
 
 > [!TIP]
-> **Backend** — Go is my first pick for a service. On the desktop, I used Rust to build [TailScout](https://github.com/shreyam1008/tailScout), a native Linux app for Tailscale.
+> **Backend** — Go is my first pick for a new service. My Git history still says Node.js, but Go is slowly catching up. I reach for Rust when I want to see if I can squeeze the whole thing into 10 MB of RAM. Also, have I mentioned I write Rust?
 
 > [!WARNING]
 > **Database** — A necessary evil I've learned to respect. I don't love writing SQL at 2 AM, but the database is always right and I am usually wrong. We may never truly understand each other — best I can do is pick SQL over NoSQL. Don't expect anything else.
 
 > [!IMPORTANT]
-> **Deployment** — Muddy, chaotic, and I love every second of it. I would put my house in a Docker container if the landlord allowed it. Caddy, Cloudflare, GitHub Actions — if it can be automated, it will be.
+> **Deployment & networking** — Muddy, chaotic, and I love every second of it. Docker, Caddy, Cloudflare, GitHub Actions — if it can be automated, it will be.
+>
+> I love [Tailscale](https://tailscale.com/). I can be halfway around the world and run a build on my friend’s beast of a PC as if we’re on the same LAN. My favorite cloud plan starts with “Hey, are you using your PC?”
 
 > [!CAUTION]
 > **Tooling** — `bun` over `node`. `uv` over `pip`. If the tool is slower than the code it manages, the tool is the bug.
@@ -302,11 +304,12 @@ Institute of Engineering, Pulchowk Campus<br/>
 ![Metabase](https://img.shields.io/badge/Metabase-2A619D?style=for-the-badge&logo=metabase&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-203B46?style=for-the-badge&logo=keycloak&logoColor=83D3F8)
 
-#### Servers & deployment
+#### Servers, deployment & networking
 
 ![Docker](https://img.shields.io/badge/Docker-165DAD?style=for-the-badge&logo=docker&logoColor=white)
 [![Arcane](https://img.shields.io/badge/Arcane-583388?style=for-the-badge)](https://getarcane.app/)
 ![Caddy](https://img.shields.io/badge/Caddy-196C98?style=for-the-badge&logo=caddy&logoColor=white)
+[![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)](https://tailscale.com/)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-9C4213?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 #### Observability
