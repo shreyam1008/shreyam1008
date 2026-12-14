@@ -28,7 +28,7 @@
 <br/>
 <sub>B.E. and M.Sc. in CS, but still Googling how to center a div</sub>
 
-I joined GitHub in January 2016. One of my early commits was a [Python price tracker](https://github.com/shreyam1008/price-tracker/commit/eb0aed8aa2d5fb51e449e37fd84282cf7e920fa9). These days, a bug in one of my apps sometimes leads to [a fix in someone else’s project](https://shreyam1008.com.np/projects/#open-source).
+I joined GitHub in January 2016. I’ve [reported bugs, tested changes and written fixes](https://shreyam1008.com.np/projects/#open-source) for tools I use.
 
 </div>
 
