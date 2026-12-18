@@ -28,7 +28,7 @@
 <br/>
 <sub>B.E. and M.Sc. in CS, but still Googling how to center a div</sub>
 
-I joined GitHub in January 2016. I’ve [reported bugs, tested changes and written fixes](https://shreyam1008.com.np/projects/#open-source) for tools I use.
+I joined GitHub in January 2016.
 
 </div>
 
