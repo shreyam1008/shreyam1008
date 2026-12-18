@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- TYPING SVG HEADER -->
-[![Shreyam Adhikari · Full-Stack Engineer · A Decade on GitHub](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=1000&height=120&lines=%F0%9F%9A%80+Full-Stack+Engineer+%7C+A+Decade+on+GitHub;%F0%9F%8F%86+National+Award+Winner+%7C+Open-Source+Toolsmith;)](https://shreyam1008.com.np/)
+[![Shreyam Adhikari · Full-Stack Engineer · 8+ Years](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=1000&height=120&lines=%F0%9F%9A%80+Full-Stack+Engineer+%7C+8%2B+Years;%F0%9F%8F%86+National+Award+Winner+%7C+Open-Source+Toolsmith;)](https://shreyam1008.com.np/)
 
 <br/>
 
 **I build tools developers actually use.**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4000&pause=2000&color=8B949E&center=true&vCenter=true&repeat=true&random=false&width=500&height=30&lines=The+rest%3F+Sweat+equity+with+a+commit+history.;Break+it.+Fix+it.+Ship+it.+Repeat.;If+it+compiles%2C+it+ships.+Probably.)](https://git.io/typing-svg)
+[![A Decade on GitHub](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4000&pause=2000&color=8B949E&center=true&vCenter=true&repeat=true&random=false&width=500&height=30&lines=A+Decade+on+GitHub;The+rest%3F+Sweat+equity+with+a+commit+history.;Break+it.+Fix+it.+Ship+it.+Repeat.;If+it+compiles%2C+it+ships.+Probably.)](https://git.io/typing-svg)
 
 <br/>
 
