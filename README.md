@@ -206,13 +206,13 @@ Institute of Engineering, Pulchowk Campus<br/>
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 [Visualise OKLCH](https://shreyam1008.github.io/visualise-oklch/)
-> **You think you know colors? Think again.**
-> <sub>VS Code / Cursor / Windsurf extension — inline OKLCH previews + interactive playground. 54 KB VSIX. Because `#ff0000` tells you nothing and `oklch(63% 0.26 29)` tells you everything.</sub><br/>
+### 🎨 [Visualise OKLCH](https://visualise-oklch.shreyam1008.com.np/)
+> **One hue change, a whole new palette.**
+> <sub>Preview OKLCH colors in VS Code, shift several swatches at once, or turn one color into 11 Tailwind CSS shades. Try the [browser converter](https://visualise-oklch.shreyam1008.com.np/#playground) with your own CSS.</sub><br/>
 
-`TypeScript 6` `VS Code API` `OKLCH` `Open VSX`
+`TypeScript` `VS Code API` `OKLCH`
 <br/>
-[![Open VSX](https://img.shields.io/badge/Open_VSX-Visualise_OKLCH-purple?style=flat-square)](https://open-vsx.org/extension/shreyam1008/visualise-oklch)
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=shreyam1008.visualise-oklch) · [Open VSX](https://open-vsx.org/extension/shreyam1008/visualise-oklch) · [VSIX](https://github.com/shreyam1008/visualise-oklch/releases/latest)
 
 </td>
 <td width="50%" valign="top">
