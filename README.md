@@ -181,13 +181,13 @@ Institute of Engineering, Pulchowk Campus<br/>
 <tr>
 <td width="50%" valign="top">
 
-### 💬 [GitVibes / GitSocial](https://gitvibes.pages.dev/)
+### 💬 [GitVibes](https://gitvibes.shreyam1008.com.np/)
 > **Where code becomes conversation.**
-> <sub>Social platform built around public GitHub activity — react to commits, comment on code, follow developers. Twitter for people who `git push` instead of posting selfies.</sub><br/>
+> <sub>A daily briefing on open-source releases and developer news. Read the discussion, follow the original sources, or catch up on a day you missed.</sub><br/>
 
 `React` `TypeScript` `Cloudflare Pages`
 <br/>
-[![GitSocial](https://img.shields.io/badge/Visit-GitSocial-brightgreen?style=flat-square)](https://gitvibes.pages.dev/)
+[![GitVibes](https://img.shields.io/badge/Visit-GitVibes-brightgreen?style=flat-square)](https://gitvibes.shreyam1008.com.np/)
 
 </td>
 <td width="50%" valign="top">
@@ -217,9 +217,9 @@ Institute of Engineering, Pulchowk Campus<br/>
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [GoBarryGo](https://github.com/shreyam1008/gobarrygo)
-> **Your browser downloads like it's dial-up. This doesn't.**
-> <sub>Desktop download manager that splits files across 16 parallel connections via aria2c. Your browser opens 1 connection like it's 2005. GoBarryGo opens 16. Math wins.</sub><br/>
+### ⚡ [GoBarryGo](https://gobarrygo.shreyam1008.com.np/)
+> **The standalone downloader is still available.**
+> <sub>New features live in [ProtoPeek Downloader](https://protopeek.shreyam1008.com.np/downloader/). Keep using GoBarryGo v0.0.9 or preview a local import of your preferences and queue.</sub><br/>
 
 `Go` `Wails v3` `React 19` `TypeScript` `aria2c` `JSON-RPC`
 <br/>
@@ -243,8 +243,8 @@ Institute of Engineering, Pulchowk Campus<br/>
 <td width="50%" valign="top">
 
 ### 🔬 [ProtoPeek](https://protopeek.shreyam1008.com.np/)
-> **Inspect the protocol and the path, not just the payload.**
-> <sub>v0.4.0 adds a Linux Network Workbench for explicit path evidence, authorized local discovery, saved snapshots, and a logical topology map alongside the gRPC and HTTP surfaces. One Go binary opens the browser UI; credentials stay out of automatic history.</sub><br/>
+> **A local workbench for APIs and networks.**
+> <sub>Inspect HTTP and gRPC requests, explore a JSON response as a graph, or trace a connection from a desktop app to the service it uses.</sub><br/>
 
 `Go` `React` `TypeScript` `Bun` `gRPC` `HTTP` `Local-first`
 <br/>
@@ -267,9 +267,9 @@ Institute of Engineering, Pulchowk Campus<br/>
 </td>
 <td width="50%" valign="top">
 
-### 🧭 [TailScout](https://shreyam1008.github.io/tailScout/)
-> **No official Linux desktop client exists for Tailscale. TailScout fills that gap.**
-> <sub>A clean, native Rust GUI for Tailscale on Linux — built with GTK4 + libadwaita. Modern, low-footprint window to see your tailnet, connect/disconnect, manage exit nodes, and send files over Taildrop. RAM usage is ~40–50 MB at runtime.</sub><br/>
+### 🧭 [TailScout](https://tailscout.shreyam1008.com.np/)
+> **A native Tailscale GUI for Linux.**
+> <sub>See which devices are online, switch exit nodes and send files with Taildrop. TailScout uses the Tailscale client already on your machine.</sub><br/>
 
 `Rust` `GTK4` `libadwaita` `Tailscale` `Linux`
 <br/>
